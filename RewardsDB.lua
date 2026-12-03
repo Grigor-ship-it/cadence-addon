@@ -1,22 +1,22 @@
 -- ============================================================================
 -- Cadence Rewards Database — US Region
--- Generated: 2026-12-02T06:01:14.535Z
--- Version: v202612020600
+-- Generated: 2026-12-03T06:01:06.314Z
+-- Version: v202612030600
 -- DO NOT EDIT — this file is auto-generated daily by the Cadence server.
 -- Keep your addon updated via CurseForge / WoWUp and this refreshes automatically.
 -- ============================================================================
 
 CADENCE_REWARDS_REGION = "us"
-CADENCE_REWARDS_GENERATED = 1796191274
+CADENCE_REWARDS_GENERATED = 1796277666
 CADENCE_REWARDS_VERSION = 1
 
 CadenceRewardsDB_us = {
-["Lhumierre-Emerald Dream"]={s=91.9,c=2,n=16,u="2026-12-02"},
-["Vitalithry-Stormscale"]={s=91.7,c=2,n=14,u="2026-12-02"},
-["Ceresine-Emerald Dream"]={s=88.0,c=2,n=7,u="2026-12-02"},
-["Thistles-Emerald Dream"]={s=83.4,c=2,n=6,u="2026-12-02"},
-["Mcversatile-Stormscale"]={s=81.0,c=2,n=5,u="2026-12-02"},
-["Womann-Thrall"]={s=77.6,c=2,n=5,u="2026-12-02"},
-["Paladín-Stormscale"]={s=75.4,c=2,n=6,u="2026-12-02"},
-["Dunhambones-Stormscale"]={s=70.0,c=2,n=5,u="2026-12-02"},
+["Lhumierre-Emerald Dream"]={s=91.9,c=2,n=16,u="2026-12-03"},
+["Vitalithry-Stormscale"]={s=91.7,c=2,n=14,u="2026-12-03"},
+["Ceresine-Emerald Dream"]={s=88.0,c=2,n=7,u="2026-12-03"},
+["Thistles-Emerald Dream"]={s=83.4,c=2,n=6,u="2026-12-03"},
+["Mcversatile-Stormscale"]={s=81.0,c=2,n=5,u="2026-12-03"},
+["Womann-Thrall"]={s=77.6,c=2,n=5,u="2026-12-03"},
+["Paladín-Stormscale"]={s=75.4,c=2,n=6,u="2026-12-03"},
+["Dunhambones-Stormscale"]={s=70.0,c=2,n=5,u="2026-12-03"},
 }
