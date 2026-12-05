@@ -1,15 +1,15 @@
 -- ============================================================================
 -- Cadence Rewards Database — EU Region
--- Generated: 2026-12-04T06:00:38.796Z
--- Version: v202612040600
+-- Generated: 2026-12-05T06:00:54.895Z
+-- Version: v202612050600
 -- DO NOT EDIT — this file is auto-generated daily by the Cadence server.
 -- Keep your addon updated via CurseForge / WoWUp and this refreshes automatically.
 -- ============================================================================
 
 CADENCE_REWARDS_REGION = "eu"
-CADENCE_REWARDS_GENERATED = 1796364038
+CADENCE_REWARDS_GENERATED = 1796450454
 CADENCE_REWARDS_VERSION = 1
 
 CadenceRewardsDB_eu = {
-["Faramip-Antonidas"]={s=94.5,c=2,n=6,u="2026-12-04"},
+["Faramip-Antonidas"]={s=94.5,c=2,n=6,u="2026-12-05"},
 }
