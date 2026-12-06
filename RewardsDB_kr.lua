@@ -1,13 +1,13 @@
 -- ============================================================================
 -- Cadence Rewards Database — KR Region
--- Generated: 2026-12-05T06:00:55.284Z
--- Version: v202612050600
+-- Generated: 2026-12-06T06:00:51.349Z
+-- Version: v202612060600
 -- DO NOT EDIT — this file is auto-generated daily by the Cadence server.
 -- Keep your addon updated via CurseForge / WoWUp and this refreshes automatically.
 -- ============================================================================
 
 CADENCE_REWARDS_REGION = "kr"
-CADENCE_REWARDS_GENERATED = 1796450455
+CADENCE_REWARDS_GENERATED = 1796536851
 CADENCE_REWARDS_VERSION = 1
 
 CadenceRewardsDB_kr = {
