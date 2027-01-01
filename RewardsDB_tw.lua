@@ -1,13 +1,13 @@
 -- ============================================================================
 -- Cadence Rewards Database — TW Region
--- Generated: 2026-12-31T06:00:47.132Z
--- Version: v202612310600
+-- Generated: 2027-01-01T06:00:51.367Z
+-- Version: v202701010600
 -- DO NOT EDIT — this file is auto-generated daily by the Cadence server.
 -- Keep your addon updated via CurseForge / WoWUp and this refreshes automatically.
 -- ============================================================================
 
 CADENCE_REWARDS_REGION = "tw"
-CADENCE_REWARDS_GENERATED = 1798696847
+CADENCE_REWARDS_GENERATED = 1798783251
 CADENCE_REWARDS_VERSION = 1
 
 CadenceRewardsDB_tw = {
